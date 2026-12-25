@@ -11,15 +11,16 @@
 
 ## 📊 Datasets
 
-All datasets are released under **MIT license** and hosted in the [`data/`](data/) folder.  
-
+The four datasets are hosted in the [`data/`](data/) folder,
+comprising 13,930 measurement records in total.
 
 | Dataset | Domain | Samples | Components | Properties | Source |
-|---------|--------|----------|-------------|------------|--------|
-| **LCE_23** | Li/Cu half-cell | 151 | 2–6 | Coulombic efficiency (CE) | [Kim et al. 2023](https://doi.org/10.1073/pnas.2214357120) |
-| **LiquidCond** | liquid electrolytes | 3,012 | 2–5 | Ionic conductivity (σ) | [Bradford et al. 2023](https://doi.org/10.1021/acscentsci.2c01123) |
-| **SolidCond** | quasi-solid electrolytes | 10,609 | 2–5 | Ionic conductivity (σ) | [Bradford et al. 2023](https://doi.org/10.1021/acscentsci.2c01123) |
-| **LCE_25*** | Li/Cu half-cell | 177 | 2–6 | Coulombic efficiency (CE) | This work (to be released) |
+|---------|--------|---------|------------|------------|--------|
+| **LCE_23** | Li/Cu half-cell | 147 | 2–6 | Coulombic efficiency (CE) | [Kim et al. 2023](https://doi.org/10.1073/pnas.2214357120) |
+| **LiquidCond** | Liquid electrolytes | 3,012 | 2–4 | Ionic conductivity (σ) | [Bradford et al. 2023](https://doi.org/10.1021/acscentsci.2c01123) |
+| **SolidCond** | Quasi-solid electrolytes | 10,609 | 1–5 | Ionic conductivity (σ) | [Bradford et al. 2023](https://doi.org/10.1021/acscentsci.2c01123) |
+| **LCE_25** | Li/Cu half-cell | 162 | 2–6 | Coulombic efficiency (CE) | This work |
+
 
 ---
 
@@ -34,7 +35,7 @@ All datasets are released under **MIT license** and hosted in the [`data/`](data
 ![Property Ranges](image/description_new.png)
 
 
-> For the **LiquidCond** and **SolidCond** datasets, we conducted a manual review of the original publications, examining each paper individually to exclude inconsistent data (e.g., duplicate but conflicting entries) and correct errors (e.g., unnormalized molar or weight ratios, incorrect SMILES strings). Data measured at extremely low temperatures (below the phase-transition point) or at extremely low concentrations (salt molar ratio < 0.0001) were also removed. The same data-processing approach was applied to the **LCE_23** and **LCE_25** datasets. **LCE_25** extends LCE_23 with all publicly available studies up to **May 2025**; **zero overlap** with LCE_23. 
+> For the **LiquidCond** and **SolidCond** datasets, we conducted a manual review of the original publications, examining each paper individually to exclude inconsistent data (e.g., duplicate but conflicting entries) and correct errors (e.g., unnormalized molar or weight ratios, incorrect SMILES strings). Data measured at extremely low temperatures (below the phase-transition point) or at extremely low concentrations (salt molar ratio < 0.0001) were also removed. The same data-processing approach was applied to the **LCE_23** and **LCE_25** datasets. **LCE_25** extends LCE_23 with all publicly available studies up to **May 2025**. 
 > 
 The **complete curated dataset** will be released upon **paper acceptance**.
 
