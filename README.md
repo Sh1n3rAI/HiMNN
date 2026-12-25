@@ -32,10 +32,9 @@ The four datasets are hosted in the [`data/`](data/) folder.
 
 ![Property Ranges](image/description_new.png)
 
-> The datasets have undergone further curation to address missing values and improve data consistency. The statistics presented here reflect the current public release and provide a more detailed characterization of the datasets described in our paper.
 > 
-> For the **LiquidCond** and **SolidCond** datasets, we conducted a manual review of the original publications, examining each paper individually to exclude inconsistent data (e.g., duplicate but conflicting entries) and correct errors (e.g., unnormalized molar or weight ratios, incorrect SMILES strings). Data measured at extremely low temperatures (below the phase-transition point) or at extremely low concentrations (salt molar ratio < 0.0001) were also removed. The same data-processing approach was applied to the **LCE_23** and **LCE_25** datasets. **LCE_25** extends LCE_23 with all publicly available studies up to **May 2025**. 
-> 
-The **complete curated dataset** will be released upon **paper acceptance**.
+> For the **LiquidCond** and **SolidCond** datasets, we manually reviewed the original publications to identify inconsistencies in the reported measurements, component ratios, and SMILES representations. A similar curation procedure was applied to the **LCE_23** and **LCE_25** datasets. **LCE_25** extends the literature coverage of **LCE_23** to include studies published through **May 2025**.
+>
+> As part of the public release, we further curated the datasets to address missing composition information and improve data consistency. **The statistics presented above are based on the current release and provide a more detailed characterization of the datasets described in our paper**.
 
 
